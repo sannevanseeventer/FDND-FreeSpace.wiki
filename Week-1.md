@@ -7,8 +7,8 @@
 <br>
 
 **Dinsdag**
-* Introductie van onze code-stack
-* Tijd om de codebase eigen te maken
+* Introductie van de code-stack
+* Codebase eigen maken
 * Introductie van het eerste project
 
 <br>
