@@ -1,3 +1,4 @@
+## Flexible block
 ```html
 import type ComponentInterface from "./interface";
 
@@ -6,10 +7,10 @@ import Image from "components/partials/Image";
 
 import styles from "./styles.module.scss";
 
-export default function LogoListMilan({
+export default function LogoList({
     title,
     link,
-    logo_list_milan,
+    logo_list,
 }: ComponentInterface) {
     return (
         <section className={styles["logolist"]}>
@@ -17,7 +18,7 @@ export default function LogoListMilan({
             <h2 className={styles["logolist__title"]}>{title}</h2>
             )
             <ul className={styles["logolist__grid"]}>
-                {logo_list_milan.map((logo) => (
+                {logo_list.map((logo) => (
                     <li
                         key={logo.label}
                         className={styles["logo-list__logo-block"]}
