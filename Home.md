@@ -1,41 +1,19 @@
 **🚏 Vind je weg door de wiki**
 
-[Week 1](https:)
+[1. Analyseren](https:)
 
-[Week 2](https:)
+[2. Ontwerpen](https:)
 
-[Week 3](https:)
+[3. Bouwen](https:)
 
-[Week 4](https:)
+[4. Integreren](https:)
 
-[Week 5](https:)
+[6. Testen](https:)
 
-[Week 6](https:)
+[7. Feedback](https:)
 
-[Week 7](https:)
+[8. Standups](https:)
 
-[Week 8](https:)
+[9. Logboek](https:)
 
-[Week 9](https:)
 
-[Week 10](https:)
-
-[Week 11](https:)
-
-[Week 12](https:)
-
-[Week 13](https:)
-
-[Week 14](https:)
-
-[Week 15](https:)
-
-[Week 16](https:)
-
-[Week 17](https:)
-
-[Week 18](https:)
-
-[Week 19](https:)
-
-[Week 20](https:)
